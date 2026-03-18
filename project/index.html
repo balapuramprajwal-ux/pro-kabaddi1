@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PKL 2026 - Official Style</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+<!-- NAVBAR -->
+<nav>
+<h2>PKL 2026</h2>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#teams">Teams</a></li>
+<li><a href="#points">Points</a></li>
+<li><a href="#matches">Matches</a></li>
+<li><a href="#players">Players</a></li>
+</ul>
+<button onclick="toggleMode()">Mode</button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Pro Kabaddi League 2026</h1>
+</div>
+ 
+<!-- LIVE SCORE -->
+<div class="score" id="scoreBoard">
+LIVE: Patna Pirates 28 - 25 U Mumba
+</div>
+
+<!-- TEAMS -->
+<section id="teams">
+<h2>PKL Teams</h2>
+
+<div class="grid">
+
+<a href="https://www.prokabaddi.com/teams/bengal-warriors-profile-3" target="_blank" class="card">
+<img src="bw.webp">
+<h3>Bengal Warriors</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/bengaluru-bulls-profile-1" target="_blank" class="card">
+<img src="bb.webp">
+<h3>Bengaluru Bulls</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/dabang-delhi-k-c-profile-2" target="_blank" class="card">
+<img src="dd kc.webp">
+<h3>Dabang Delhi KC</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/gujarat-giants-profile-31" target="_blank" class="card">
+<img src="gg.webp">
+<h3>Gujarat Giants</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/haryana-steelers-profile-28" target="_blank" class="card">
+<img src="hs.webp">
+<h3>Haryana Steelers</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/jaipur-pink-panthers-profile-4" target="_blank" class="card">
+<img src="jpp.jpeg">
+<h3>Jaipur Pink Panthers</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/patna-pirates-profile-6" target="_blank" class="card">
+<img src="pp.webp">
+<h3>Patna Pirates</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/puneri-paltan-profile-7" target="_blank" class="card">
+<img src="ppaltan.webp">
+<h3>Puneri Paltan</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/tamil-thalaivas-profile-29" target="_blank" class="card">
+<img src="tamil.webp">
+<h3>Tamil Thalaivas</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/telugu-titans-profile-8" target="_blank" class="card">
+<img src="tt.webp">
+<h3>Telugu Titans</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/u-mumba-profile-5" target="_blank" class="card">
+<img src="u mamba.webp">
+<h3>U Mumba</h3>
+</a>
+
+<a href="https://www.prokabaddi.com/teams/up-yoddhas-profile-30" target="_blank" class="card">
+<img src="up.webp">
+<h3>UP Yoddhas</h3>
+</a>
+
+</div>
+</section>
+
+<!-- POINTS TABLE -->
+<section id="points">
+<h2>Points Table</h2>
+<table>
+<tr>
+<th>Pos</th>
+<th>Team</th>
+<th>Played</th>
+<th>Won</th>
+<th>Lost</th>
+<th>NRP</th>
+<th>Points</th>
+</tr>
+<tr><td>1</td><td>Puneri Paltan</td><td>12</td><td>9</td><td>3</td><td>+42</td><td>45</td></tr>
+<tr><td>2</td><td>Jaipur Pink Panthers</td><td>12</td><td>8</td><td>4</td><td>+30</td><td>40</td></tr>
+<tr><td>3</td><td>Haryana Steelers</td><td>12</td><td>8</td><td>4</td><td>+25</td><td>38</td></tr>
+<tr><td>4</td><td>Dabang Delhi KC</td><td>12</td><td>7</td><td>5</td><td>+20</td><td>35</td></tr>
+<tr><td>5</td><td>Patna Pirates</td><td>12</td><td>6</td><td>6</td><td>+5</td><td>30</td></tr>
+<tr><td>6</td><td>U Mumba</td><td>12</td><td>6</td><td>6</td><td>+2</td><td>28</td></tr>
+<tr><td>7</td><td>Bengal Warriors</td><td>12</td><td>5</td><td>7</td><td>-5</td><td>25</td></tr> 
+<tr><td>8</td><td>UP Yoddhas</td><td>12</td><td>5</td><td>7</td><td>-10</td><td>23</td></tr>
+<tr><td>9</td><td>Gujarat Giants</td><td>12</td><td>4</td><td>8</td><td>-15</td><td>20</td></tr>
+<tr><td>10</td><td>Tamil Thalaivas</td><td>12</td><td>4</td><td>8</td><td>-18</td><td>18</td></tr>
+<tr><td>11</td><td>Bengaluru Bulls</td><td>12</td><td>3</td><td>9</td><td>-22</td><td>15</td></tr>
+<tr><td>12</td><td>Telugu Titans</td><td>12</td><td>2</td><td>10</td><td>-30</td><td>10</td></tr>
+</table>
+</section>
+
+<!-- MATCHES -->
+<section id="matches">
+<h2>Upcoming Matches</h2>
+<div class="grid">
+<div class="card"><h3>Patna Pirates vs U Mumba</h3><p>12 March 2026 - 7:30 PM</p></div>
+<div class="card"><h3>Jaipur vs Haryana</h3><p>14 March 2026 - 8:00 PM</p></div>
+<div class="card"><h3>Puneri vs Delhi</h3><p>16 March 2026 - 7:00 PM</p></div>
+</div>
+</section>
+
+<!-- PLAYERS -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PKL 2026 - Horizontal Players</title>
+
+<style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(to right,#0f0c29,#302b63,#24243e);
+color:white;
+}
+
+/* Section */
+section{
+padding:50px 20px;
+}
+
+h2{
+color:#ff6b00;
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+}
+
+/* Horizontal Card */
+.player-card{
+display:flex;
+align-items:center;
+background:linear-gradient(145deg,#1c1c1c,#2a2a2a);
+margin:20px auto;
+padding:20px;
+border-radius:20px;
+max-width:900px;
+transition:0.4s;
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+
+.player-card:hover{
+transform:scale(1.03);
+box-shadow:0 0 25px #ff6b00;
+}
+
+/* Image */
+.player-card img{
+width:150px;
+height:150px;
+border-radius:15px;
+object-fit:cover;
+border:4px solid #ff6b00;
+margin-right:25px;
+}
+
+/* Player Info */
+.player-info h3{
+margin:0 0 10px;
+color:#ff6b00;
+font-size:24px;
+}
+
+.player-info p{
+margin:5px 0;
+color:#ccc;
+font-size:16px;
+}
+
+.player-stats{
+margin-top:10px;
+color:#aaa;
+font-size:14px;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+.player-card{
+flex-direction:column;
+text-align:center;
+}
+
+.player-card img{
+margin-right:0;
+margin-bottom:15px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h2>🔥 Top Players - PKL 2026</h2>
+
+<div class="player-card">
+<img src="pardeep.webp" alt="Pardeep Narwal">
+<div class="player-info">
+<h3>Pardeep Narwal</h3>
+<p>UP Yoddhas</p>
+<div class="player-stats">
+Raid Points: 134 <br>
+Matches: 12
+</div>
+</div>
+</div>
+
+<div class="player-card">
+<img src="Maninder Singh.webp" alt="Maninder Singh">
+<div class="player-info">
+<h3>Maninder Singh</h3>
+<p>Bengal Warriors</p>
+<div class="player-stats">
+Raid Points: 120 <br>
+Matches: 12
+</div>
+</div>
+</div>
+
+<div class="player-card">
+<img src="image4.jpeg" alt="Fazel Atrachali">
+<div class="player-info">
+<h3>Fazel Atrachali</h3>
+<p>U Mumba</p>
+<div class="player-stats">
+Tackle Points: 58 <br>
+Matches: 12
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<div class="popup" id="popup">
+<h2 id="teamName"></h2>
+<p>Team Details Coming Soon</p>
+<button onclick="closePopup()">Close</button>
+</div>
+
+<footer>
+© 2026 PKL Website
+</footer>
+
+<script>
+function showTeam(name){
+document.getElementById("popup").style.display="block";
+document.getElementById("teamName").innerText=name;
+}
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+function toggleMode(){
+document.body.classList.toggle("light");
+}
+let score1 = 28;
+let score2 = 25;
+setInterval(()=>{
+score1 += Math.floor(Math.random()*2);
+score2 += Math.floor(Math.random()*2);
+document.getElementById("scoreBoard").innerText =
+"LIVE: Patna Pirates "+score1+" - "+score2+" U Mumba";
+},5000);
+</script>
+
+</body>
+</html>
